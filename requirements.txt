@@ -1,0 +1,16 @@
+torch
+numpy
+pandas
+langchain
+langchain-core
+langchain-community
+langchain-huggingface
+langchain-groq
+gymnasium
+pettingzoo
+sentence-transformers
+langchain-chroma
+chromadb
+transformers
+
+
